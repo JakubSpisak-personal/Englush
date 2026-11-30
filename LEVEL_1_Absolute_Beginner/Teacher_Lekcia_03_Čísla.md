@@ -1,343 +1,40 @@
-# 🔢 Lekcia 1.3: Čísla 0-20
+# Lekcia 1.3: Čísla 0–20 – pre učiteľa
 
-## 🎓 Pre Učitela - Pedagogický Materiál
+## Cieľ a príprava
 
----
+Žiak rozpozná aspoň 4 z 5 diktovaných čísel, zrozumiteľne prečíta aspoň 4 z 5 skúšaných číslic a odpovie na otázku o počte. Pripravte [pracovný list](Student_Lekcia_03_Čísla.md), papier a pero. Počúvanie zabezpečuje učiteľ, nahrávka ani internet nie sú potrebné.
 
-## 📋 Plán Lekcie
+Slovenský prepis je orientačný. Modelujte *three* a *thirteen* s /θ/, nie slovenským /t/; dôraz pri izolovaných číslach 13–19 je spravidla na *-teen*, no v kontexte sa môže posunúť. Prejdite aj nepravidelný pravopis *three → thirteen*, *five → fifteen*, *eight → eighteen*. Hodnoťte zrozumiteľnosť, nie konkrétny prízvuk.
 
-**Časový Plán:** 45 minút
-- Teoretická časť: 10 minút
-- Praktické Počítanie: 15 minút
-- Interaktívne Cvičenia: 15 minút
-- Domáce Cvičenia: 5 minút
+## Plán hodiny: 45 minút
 
-**Cieľ:** Študent bude vedieť počítať od 0 do 20 a odpovídať na otázku "How many?"
+| Čas | Postup |
+|---|---|
+| 0–4 min | Krátko zopakujte pozdrav a predstavenie z lekcie 1.2. |
+| 4–12 min | Nacvičte čísla 0–10: hovorte, žiak opakuje a ukazuje zápis. |
+| 12–20 min | Rovnako nacvičte 11–20; porovnajte 13/15 a 20. |
+| 20–27 min | Žiak samostatne rieši A–C; spoločne skontrolujte. |
+| 27–31 min | Nadiktujte D podľa scenára; porovnajte výsledky. |
+| 31–36 min | Vysvetlite *How many?*, prejdite E a ústnu úlohu F. |
+| 36–42 min | Urobte záverečné overenie bez tabuľky. |
+| 42–45 min | Zadajte domácu úlohu a zaznamenajte výsledok. |
 
----
+## Kľúč k pracovnému listu
 
-## 🎯 Vzdelávacie Ciele
+- **A:** 1 zero; 2 three; 3 eight; 4 eleven; 5 twelve; 6 fifteen; 7 eighteen; 8 twenty.
+- **B:** 1 three, five; 2 eleven, thirteen; 3 eighteen, twenty.
+- **C:** 1 7; 2 13; 3 16; 4 19; 5 20.
+- **D – diktát:** Každé číslo povedzte anglicky dvakrát: *two, twelve, fifteen, eighteen, twenty*. Kľúč: 1 2; 2 12; 3 15; 4 18; 5 20.
+- **E:** 1 Five apples. 2 One pen. 3 Zero apples. 4 Twelve pens. Prijmite aj celé vety *I have ...* s rovnakým počtom a správnym podstatným menom.
+- **F:** Vzostupne zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. Samostatné čísla: three, five, thirteen, fifteen, twenty. Dialóg: *How many pens?* – *Two pens.*
+- **Domáca úloha:** 1 two, six, twelve, fourteen, nineteen; 2 4, 11, 18; 3 Three apples. Prijmite aj *I have three apples.* Pri hlasnom počítaní overte poradie podľa kľúča F.
 
-Študent bude schopný:
-✅ Vysloviť čísla 0-20
-✅ Počítať dohora a dozadu
-✅ Odpovedať na "How many?"
-✅ Používať čísla v dialógoch
+## Záverečné overenie
 
----
+1. Bez ukázania nadiktujte po anglicky, každé dvakrát: *one, eight, eleven, fourteen, nineteen*. Žiak píše číslicami. Kľúč: **1, 8, 11, 14, 19**. Skóre: ___/5.
+2. Ukážte na papieri číslice **0, 3, 7, 16, 20**. Žiak ich prečíta po anglicky bez tabuľky: *zero, three, seven, sixteen, twenty*. Skóre: ___/5.
+3. Povedzte „How many pens?“, ukážte číslicu **2** a vysvetlite, že ide o počet pier. Očakávajte *Two pens* alebo *I have two pens*. Splnené: áno / nie.
 
-## 📚 Pedagogické Stratégie
+Pri aspoň 4/5 v oboch častiach a správnej odpovedi na tretiu otázku pokračujte lekciou 1.4. Inak si precvičte konkrétne chyby a overenie zopakujte na ďalšom stretnutí. Výsledok nie je certifikát ani jazyková úroveň.
 
-### Fáza 1: Úvod (5 minút)
-
-**Čo Povedať:**
-"Ahoj! Dnes sa naučíme čísla v angličtine. Je to veľmi dôležité! Počítame 0 až 20.
-
-Začneme pomaly, potom rýchlejšie. Počúvaj ma pozorne."
-
-**Aktivity:**
-1. Pýtaj sa: "Poznaš nejaké čísla po anglicky?"
-2. Vypočúvaj odpovede (0, 1, 2...)
-3. Povedz: "Super! Teraz ti to všetko naučím!"
-
----
-
-### Fáza 2: Teória - Čísla 0-10 (5 minút)
-
-**Ako Vysvetliť - Pomaly:**
-
-```
-Učiteľ: "Počúvaj pozorne:"
-
-Zero - Z-E-R-O
-One - W-A-N
-Two - T-U-U
-Three - T-R-I-I
-Four - F-O-R
-Five - F-A-I-V
-Six - S-I-K-S
-Seven - S-E-V-E-N
-Eight - E-I-T
-Nine - N-A-I-N
-Ten - T-E-N
-
-Teraz ty! Opakovaj za mnou!"
-```
-
-**Opakovanie:**
-1. Prvý pokus - Pomaly (1 sekunda na číslo)
-2. Druhý pokus - Normálne (0,5 sekundy na číslo)
-3. Tretí pokus - Rýchlo (0,3 sekundy na číslo)
-
----
-
-### Fáza 3: Teória - Čísla 11-20 (5 minút)
-
-**Ako Vysvetliť - Vzory:**
-
-**Vzor 1: 11-19 (Všetky Končia na "-teen")**
-
-```
-Eleven - É-LEV-EN (Zvláštny!)
-Twelve - TWELV (Zvláštny!)
-Thirteen - THIR-TEEN
-Fourteen - FOR-TEEN
-Fifteen - FIF-TEEN
-Sixteen - SIK-STEEN
-Seventeen - SEV-EN-TEEN
-Eighteen - EI-TEEN
-Nineteen - NI-NTEEN
-```
-
-**Vzor 2: 20**
-
-```
-Twenty - TWEN-TI
-```
-
----
-
-## 🎯 Cvičenie 1: Počítanie od 1 do 10 (5 minút)
-
-**Učiteľ Počíta, Študent Opakovaje:**
-
-```
-Učiteľ: "One!"
-Študent: "One!"
-
-Učiteľ: "Two!"
-Študent: "Two!"
-
-... a tak ďalej do 10
-```
-
-**Ako Kontrolovať:**
-- Správna Výslovnosť? ✅ / ❌
-- Správny Čas? ✅ / ❌
-
----
-
-## 🎯 Cvičenie 2: Počítanie od 1 do 20 (5 minút)
-
-**Spolu Počítame:**
-
-```
-Učiteľ a Študent: "One, Two, Three, Four, Five...
-                   ...Sixteen, Seventeen, Eighteen, Nineteen, Twenty!"
-```
-
-**Opakovanie:**
-1. Prvý pokus - Spolu, pomaly
-2. Druhý pokus - Spolu, normálne
-3. Tretí pokus - Študent sám
-
----
-
-## 🎯 Cvičenie 3: Počítanie Dozadu (5 minút)
-
-**Ako Cvičiť:**
-
-```
-Učiteľ: "Teraz počítame odzadu: Twenty, Nineteen, Eighteen..."
-
-Opakovanie:
-1. Pomaly (spolu s učiteľom)
-2. Normálne
-3. Sám bez papiera
-```
-
----
-
-## 💬 Cvičenie 4: Dialóg "How Many?" (10 minút)
-
-### Scenárika 1: Jednoduché Čísla
-
-**Učiteľ Hrá Osobu A, Študent Hrá Osobu B:**
-
-```
-Učiteľ:   "How many apples do you have?"
-Študent:  "I have five apples."
-Učiteľ:   "That's great!"
-```
-
-**Ako Kontrolovať:**
-| Čo Počúť | Správne | Chybne |
-|----------|---------|--------|
-| **How many** | hau méni | hau mut |
-| **I have** | aj hav | ai háf |
-| **Five** | fajv | faif |
-
----
-
-### Scenárika 2: Vek
-
-**Učiteľ Hrá Osobu A, Študent Hrá Osobu B:**
-
-```
-Učiteľ:   "How old are you?"
-Študent:  "I'm thirteen years old."
-Učiteľ:   "Great! I'm fifteen."
-```
-
----
-
-## 🔍 Kontrolný Zoznam Pre Učitele
-
-**Po Lekcii Vyplň:**
-
-```
-Študent: ____________________________
-
-HODNOTENIE (Áno/Nie):
-
-Návyk 1: Viem čísla 0-10                  ☐ ✅ / ☐ ❌
-         Preskočené: _______
-
-Návyk 2: Viem čísla 11-20                 ☐ ✅ / ☐ ❌
-         Preskočené: _______
-
-Návyk 3: Viem počítať dohora              ☐ ✅ / ☐ ❌
-         Bez papiera: ☐ Áno / ☐ Nie
-
-Návyk 4: Viem počítať dozadu              ☐ ✅ / ☐ ❌
-         Bez papiera: ☐ Áno / ☐ Nie
-
-Návyk 5: Viem odpovedať na "How many?"    ☐ ✅ / ☐ ❌
-         Príklad odpovede: _______
-
-CELKOVÉ HODNOTENIE:
-☐ Skvelý pokrok (90-100%)
-☐ Dobrý pokrok (80-89%)
-☐ Výborný pokrok (70-79%)
-☐ Potrebuje Opakovanie
-
-OBLASTI VYLEPŠENIA:
-_______________________________
-```
-
----
-
-## 📊 Chybné Vyslovnosti - Ako Ich Opraviť
-
-### Časté Chyby:
-
-| Číslo | Chyba | Správne | Ako Opraviť |
-|-------|-------|---------|-----------|
-| **3** | "Tree" | "Three" | Dve "e" na konci |
-| **5** | "Fiv" | "Five" | "F-AY-V" |
-| **8** | "Eit" | "Eight" | "EI-T" |
-| **13** | "Thir-tin" | "Thir-TEEN" | Stres na "TEEN" |
-
----
-
-## 💡 Rady Pre Učitele
-
-### Ako Zvládzať Ťažkosti
-
-**Problém:** Študent zamieňa čísla
-```
-Príklad: Povedz "Five" namiesto "Four"
-
-Riešenie:
-1. Povedz správne číslo
-2. Nech opakovaje 3-krát
-3. Pokračuj ďalej
-```
-
-**Problém:** Študent nemôže počítať dozadu
-```
-Riešenie:
-1. Počítaj spolu (pomaly)
-2. Počítaj spolu (normálne)
-3. Nech počíta sám (s pomocou)
-4. Nech počíta sám (bez papiera)
-```
-
-**Problém:** Študent sa nudí
-```
-Riešenie:
-1. Zrob si aktivitu zábavnou (hry)
-2. Počítaj divne (rýchlo, pomaly, basovým hlasom...)
-3. Počítaj len párne alebo nepárne čísla
-```
-
----
-
-## 🎁 Interaktívne Hry
-
-### Hra 1: Guess the Number (Hádaj Číslo)
-
-**Ako Robiť:**
-1. Myslí si číslo (0-20)
-2. Študent háda: "Is it five?"
-3. Ty: "No, it's bigger" alebo "Yes, it is!"
-4. Pokračuj, kým neuhádne
-
----
-
-### Hra 2: Counting Chains (Reťazec Počítania)
-
-**Ako Robiť:**
-1. Začni: "One"
-2. Študent: "Two"
-3. Ty: "Three"
-4. Študent: "Four"
-5. ... pokračuj do 20
-
----
-
-### Hra 3: Missing Numbers (Chýbajúce Čísla)
-
-**Ako Robiť:**
-```
-Čísla:  1, 2, _, 4, 5, _, 7, _, _
-
-Študent: "Three, Six, Eight, Nine!"
-```
-
----
-
-## 📝 Domáce Cvičenie - Pokyny
-
-**Čo Povedať Študentovi:**
-
-"Doma budeš robiť tieto veci každý deň:
-
-1. **Počítaj 0-20** (5 minút)
-   - Počítaj dohora (1 krát)
-   - Počítaj dozadu (1 krát)
-   - Opakovaj bez papiera!
-
-2. **Počúvaj YouTube** (5 minút)
-   - Hľadaj 'English Numbers 1-20'
-   - Počúvaj a opakovaj
-
-3. **Napíš Vety** (5 minút)
-   - 'I have ___ (číslo)'
-   - 'I am ___ (číslo) years old'
-
-4. **Prax s Rodinou** (5 minút)
-   - Počítaj s rodinou
-   - Spýtaj sa 'How many?'
-
-Všetko dohromady: 20 minút denne!"
-
----
-
-## ✅ Ako Posúdiť Pokrok
-
-### Skúška Počítania:
-
-```
-Učiteľ: "Count to twenty!"
-Študent: "One, Two, Three..."
-
-Správne? ☐ Áno / ☐ Nie (preskočené: _____)
-Bez papiera? ☐ Áno / ☐ Nie
-Správna Výslovnosť? ☐ Áno / ☐ Nie (chyby: _____)
-```
-
----
-
-**Prajeme ti veľa úspechu!** 🌟
-
+**Čo zopakovať:** __________________________________________

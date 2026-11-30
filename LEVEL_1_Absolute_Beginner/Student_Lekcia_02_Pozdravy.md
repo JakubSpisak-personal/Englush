@@ -100,3 +100,5 @@ Bez textu pozdrav učiteľa, spýtaj sa na jeho meno, povedz svoje meno a rozlú
 - [ ] Viem pozdraviť a rozlúčiť sa.
 - [ ] Viem sa opýtať na meno a povedať svoje meno.
 - [ ] Viem odpovedať na „How are you?“
+
+Ďalej: [Lekcia 1.3 – čísla](Student_Lekcia_03_Čísla.md).

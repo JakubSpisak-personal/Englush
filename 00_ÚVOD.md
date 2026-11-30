@@ -1,6 +1,6 @@
 # 📚 Študijný program anglického jazyka
 
-> **Aktuálny stav:** Na prvé dve hodiny použi [rýchly štart](QUICK_START.md). Zvyšok tohto úvodu opisuje plán a nie všetky uvedené materiály alebo testy sú pripravené. Dosiahnutie pokročilej úrovne nie je zaručené.
+> **Aktuálny stav:** Na prvé štyri hodiny použi [rýchly štart](QUICK_START.md). Zvyšok tohto úvodu opisuje plán a nie všetky uvedené materiály alebo testy sú pripravené. Dosiahnutie pokročilej úrovne nie je zaručené.
 
 ## Ahoj! Vitaj v tvojom študijnom programe 👋
 

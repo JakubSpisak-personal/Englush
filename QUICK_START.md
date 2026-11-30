@@ -1,4 +1,4 @@
-# Rýchly štart: prvé dve hodiny
+# Rýchly štart: prvé štyri hodiny
 
 ## Príprava
 
@@ -16,4 +16,16 @@
 - Učiteľ: [plán, posluch a kľúč](LEVEL_1_Absolute_Beginner/Teacher_Lekcia_02_Pozdravy.md)
 - Po hodine: 10–15 minút domácej úlohy a krátky rozhovor.
 
-Žiak postupuje podľa výsledkov, nie podľa pevného dátumu. Výsledky si môže zaznamenať do [záznamu pokroku](POKROK.md). Ďalšie lekcie sú zatiaľ koncepty – viac v [indexe](INDEX.md).
+## Hodina 3 – čísla 0–20 (45 minút)
+
+- Žiak: [Lekcia 1.3](LEVEL_1_Absolute_Beginner/Student_Lekcia_03_Čísla.md)
+- Učiteľ: [plán, diktát a kľúč](LEVEL_1_Absolute_Beginner/Teacher_Lekcia_03_Čísla.md)
+- Po hodine: 10–15 minút domácej úlohy a opakovanie čísel.
+
+## Hodina 4 – farby a rodina (50 minút)
+
+- Žiak: [Lekcia 1.4](LEVEL_1_Absolute_Beginner/Student_Lekcia_04_Farby_Rodina.md)
+- Učiteľ: [plán, posluch a kľúč](LEVEL_1_Absolute_Beginner/Teacher_Lekcia_04_Farby_Rodina.md)
+- Po hodine: 10–15 minút domácej úlohy; použiť možno aj vymyslenú rodinu.
+
+Žiak postupuje podľa výsledkov, nie podľa pevného dátumu. Výsledky si môže zaznamenať do [záznamu pokroku](POKROK.md). Lekcie úrovne 2 a vyššie sú zatiaľ koncepty – viac v [indexe](INDEX.md).

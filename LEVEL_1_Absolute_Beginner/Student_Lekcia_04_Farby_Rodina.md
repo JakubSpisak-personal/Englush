@@ -1,230 +1,114 @@
-# 🌈 Lekcia 1.4: Farby a Rodina
-
-## 📌 Pre Žiaka
+# Lekcia 1.4: Farby a rodina
 
----
+## Pre žiaka
 
-## 🎯 Čo sa Naučíš?
+**Cieľ:** Pomenovať bežné farby a členov rodiny, povedať farbu veci a predstaviť člena skutočnej alebo vymyslenej rodiny. Priprav si pero a papier. Text na počúvanie prečíta učiteľ alebo iný človek.
 
-Po tejto lekcii budeš vedieť:
-- ✅ Všetky hlavní farby
-- ✅ Ako popisovať farby
-- ✅ Názvy členov rodiny
-- ✅ Jednoduché vety o rodine
-
----
+## 1. Farby
 
-## 🎨 FARBY - Nauč sa!
+Prepis výslovnosti je len približná slovenská pomôcka. Počúvaj učiteľa a zopakuj.
 
-Opakovaj si každú farbu 2-krát:
+| Anglicky | Približne | Slovensky |
+|---|---|---|
+| red | red | červená |
+| blue | blú | modrá |
+| yellow | jelou | žltá |
+| green | grín | zelená |
+| black | blek | čierna |
+| white | wajt | biela |
+| brown | braun | hnedá |
+| pink | pink | ružová |
+| orange | orindž | oranžová |
+| purple | pérpl | fialová |
+| grey / gray | grej | sivá |
 
-| Farba | Angličtina | Výslovnosť | Opakovanie |
-|-------|-----------|-----------|-----------|
-| Červená | Red | **red** | _____ |
-| Modrá | Blue | **blu** | _____ |
-| Žltá | Yellow | **jélo** | _____ |
-| Zelená | Green | **grín** | _____ |
-| Čierna | Black | **blak** | _____ |
-| Biela | White | **wait** | _____ |
-| Oranžová | Orange | **órindž** | _____ |
-| Ružová | Pink | **pink** | _____ |
-| Fialová | Purple | **pérpl** | _____ |
-| Hnedá | Brown | **braun** | _____ |
-| Sivá | Gray/Grey | **grej** | _____ |
-
----
+*Grey* a *gray* sú dve správne podoby toho istého slova.
 
-## 🗣️ FRÁZY S FARBAMI
+**What color is it?** – Akej je to farby?  
+**It's blue.** – Je to modré. (*It's* = *It is*.)  
+**A red pen.** – Červené pero. Farba stojí pred názvom veci.
 
-| Angličtina | Výslovnosť | Slovenčina | Cvič |
-|------------|-----------|-----------|------|
-| **What color is it?** | **vot kolor iz it** | Akej farby to je? | _____ |
-| **It's red** | **its red** | Je to červené | _____ |
-| **Red and blue** | **red end blu** | Červené a modré | _____ |
-| **My favorite color** | **maj fejvorit kolor** | Moja obľúbená farba | _____ |
-| **I like blue** | **aj laik blu** | Mám rád modré | _____ |
+## 2. Rodina
 
----
+| Anglicky | Približne | Slovensky |
+|---|---|---|
+| mother | madher | matka |
+| father | fádher | otec |
+| sister | sister | sestra |
+| brother | bradher | brat |
+| grandmother | grendmadher | stará mama |
+| grandfather | grendfádher | starý otec |
+| aunt | ant / ánt | teta |
+| uncle | ankl | strýko |
+| cousin | kazin | bratranec alebo sesternica |
+| family | femili | rodina |
 
-## 🎯 CVIČENIE 1: Vyslov Farby
+V prepise *dh* približne označuje znelé anglické **th** /ð/: jazyk sa jemne dotýka zubov a hlasivky vibrujú. Výslovnosť *aunt* sa líši podľa prízvuku; obe uvedené možnosti sú bežné.
 
-Vyslov tieto farby nahlas:
+**This is my sister.** – Toto je moja sestra.  
+**I have a brother.** – Mám brata.  
+**Her name is Anna.** – Volá sa Anna. (o žene)  
+**His name is Tom.** – Volá sa Tom. (o mužovi)
 
-```
-1. Red           👉 ___________________
-2. Blue          👉 ___________________
-3. Yellow        👉 ___________________
-4. Green         👉 ___________________
-5. Black         👉 ___________________
-6. White         👉 ___________________
-7. Orange        👉 ___________________
-8. Pink          👉 ___________________
-9. Purple        👉 ___________________
-10. Brown        👉 ___________________
-```
+*My* znamená „môj/moja/moje“. *A* používame pred jedným členom rodiny v spojení „I have a sister“. Frázy sa zatiaľ nauč ako celky; podrobnejšia gramatika príde neskôr.
 
----
+## 3. Cvičenia
 
-## 🎯 CVIČENIE 2: Spoj Farby
+### A. Spoj farby
 
-Spoj farbu s viacovkou:
+1. red ___  2. blue ___  3. green ___  4. white ___  5. brown ___
 
-```
-1. Red           A) Sky 🌤️
-2. Blue          B) Grass 🌱
-3. Yellow        C) Apple 🍎
-4. Green         D) Sun ☀️
+a) biela  b) hnedá  c) zelená  d) červená  e) modrá
 
-Odpovede: 1-C, 2-A, 3-D, 4-B
-```
+### B. Napíš po anglicky
 
----
+1. žltá: __________  2. čierna: __________  3. ružová: __________
+4. sivá: __________  5. oranžová: __________
 
-## 👨‍👩‍👧 RODINA - Nauč sa!
+### C. Doplň člena rodiny
 
-Opakovaj si každého člena rodiny 2-krát:
+1. matka = __________  2. otec = __________
+3. sestra = __________  4. brat = __________
+5. stará mama = __________  6. bratranec alebo sesternica = __________
 
-| Člen | Angličtina | Výslovnosť | Opakovanie |
-|------|-----------|-----------|-----------|
-| Otec | Father | **fáðer** | _____ |
-| Matka | Mother | **mádðer** | _____ |
-| Syn | Son | **san** | _____ |
-| Dcéra | Daughter | **dóter** | _____ |
-| Brat | Brother | **bráðer** | _____ |
-| Sestra | Sister | **sísðer** | _____ |
-| Dedko | Grandfather | **grándfáðer** | _____ |
-| Babka | Grandmother | **gránmádðer** | _____ |
-| Strýko | Uncle | **ankl** | _____ |
-| Teta | Aunt | **ant** | _____ |
-| Bratranec | Cousin | **kazin** | _____ |
-| Rodina | Family | **fámli** | _____ |
+### D. Doplň rozhovory
 
----
+1. A: What color is it?  
+   B: It's __________. (modrá)
+2. A: Who is this? (Kto je to?)  
+   B: This is my __________. (sestra)
+3. A: What's her name? (Ako sa volá?)  
+   B: Her name is __________. (Anna)
 
-## 🗣️ FRÁZY O RODINE
+### E. Počúvaj a odpovedz
 
-| Angličtina | Slovenčina | Cvič |
-|------------|-----------|------|
-| **My mother is nice** | Moja matka je milá | _____ |
-| **I have a brother** | Mám brata | _____ |
-| **Do you have sisters?** | Máš sestry? | _____ |
-| **My father likes sports** | Môj otec má rád šport | _____ |
-| **We are a family** | Sme rodina | _____ |
+Učiteľ dvakrát prečíta krátky text o vymyslenej rodine. Odpovedz jedným slovom alebo krátkou vetou.
 
----
+1. Ako sa volá sestra? ____________________
+2. Akej farby je jej pero? ____________________
+3. Ako sa volá brat? ____________________
 
-## 🎯 CVIČENIE 3: Napíš Rodinu
+### F. Hovor a píš
 
-Napíš členy svojej rodiny po anglicky:
+Vyber si skutočnú alebo vymyslenú rodinu. Predstav dvoch jej členov podľa vzoru „This is my sister. Her name is Anna.“ Povedz aj farbu pera alebo inej veci podľa vzoru „It's red.“
 
-```
-My Family:
+1. __________________________________________
+2. __________________________________________
+3. __________________________________________
 
-Mother: _____________________________
-Father: _____________________________
-Sister/Brother: _____________________
-Grandmother: ________________________
-Grandfather: ________________________
+## 4. Domáca úloha: 10–15 minút
 
-Do you have:
-Siblings? ___ How many? _____
-Cousins? ___ How many? _____
-Uncles? ___ How many? _____
-Aunts? ___ How many? _____
-```
+1. Prelož: modrá, zelená, sestra, brat, starý otec.
+2. Doplň: „What color is it?“ – „It's __________.“ (červená)
+3. Napíš dve vety o skutočnej alebo vymyslenej rodine a jednu vetu o farbe. Prečítaj ich nahlas.
+4. Zopakuj čísla 0–20 z lekcie 1.3.
 
----
+## 5. Overenie
 
-## 🎯 CVIČENIE 4: Doplň Dialóg
+Učiteľ ti zadá päť farieb a päť členov rodiny na preklad do angličtiny. Potom povieš vetu o farbe a predstavíš člena rodiny. Bez učiteľa si môžeš písomné odpovede porovnať s tabuľkou; hovorenie si daj skontrolovať neskôr.
 
-**Dialóg o Farbe:**
+- [ ] Viem pomenovať farby a členov rodiny z tabuľky.
+- [ ] Viem odpovedať na „What color is it?“.
+- [ ] Viem predstaviť skutočného alebo vymysleného člena rodiny.
 
-```
-Person A: "What color is your shirt?"
-Person B: "It's _____."
-Person A: "That's a nice _____ color!"
-
-Odpoveď: Blue, blue
-```
-
-**Dialóg o Rodine:**
-
-```
-Person A: "Tell me about your family."
-Person B: "I have a mother, father, and _____."
-Person A: "What's your sister's name?"
-Person B: "Her name is _____."
-
-Odpoveď: sister, [tvoje meno]
-```
-
----
-
-## 🎯 CVIČENIE 5: Vytvor Vety
-
-Vytvor vety podľa vzoru:
-
-```
-1. I like _____ (farba)
-   I like blue.
-
-2. My _____ (člen rodiny) has _____ (farba) _____ (vec)
-   My brother has a blue car.
-
-3. My mother is _____. (popis)
-   My mother is very nice.
-```
-
----
-
-## 🎯 CVIČENIE 6: Vypočuj a Napíš
-
-Vypočuj si na YouTube a napíš, čo počuješ:
-
-**Video:** "Colors and Family in English"
-
-```
-1. Počujem: "Red" 👉 Napíšem: _____
-2. Počujem: "My sister" 👉 Napíšem: _____
-3. Počujem: "Yellow car" 👉 Napíšem: _____
-4. Počujem: "My mother" 👉 Napíšem: _____
-5. Počujem: "Green grass" 👉 Napíšem: _____
-```
-
----
-
-## 📝 Domáce Cvičenie
-
-**Čas:** 20 minút denne
-
-- [ ] Vyslov všetky farby 2-krát
-- [ ] Vyslov všetkých 12 členov rodiny
-- [ ] Napíš si svoju rodinu
-- [ ] Počúvaj si na YouTube
-- [ ] Vytvor 5 viet o svojej rodine
-
----
-
-## ✅ Kontrolný Zoznam
-
-Po tejto lekcii:
-- [ ] Viem všetky farby
-- [ ] Viem popisovať farby
-- [ ] Viem všetkých členov rodiny
-- [ ] Viem hovoriť o svojej rodine
-- [ ] Viem tvoriť jednoduché vety
-
----
-
-## 🎉 GRATULÁCÍ!
-
-**Zvládol si LEVEL 1 - Absolute Beginner!** 🎉
-
-Teraz poznáš:
-✅ Abecedy a Výslovnosť
-✅ Pozdravy a Predstavenia
-✅ Čísla 0-20
-✅ Farby a Rodinu
-
-**Pokračuj na LEVEL 2: Beginner!** 🚀
-
+Ďalšie materiály: [index programu](../INDEX.md). Lekcie úrovne 2 sú zatiaľ koncepty.
