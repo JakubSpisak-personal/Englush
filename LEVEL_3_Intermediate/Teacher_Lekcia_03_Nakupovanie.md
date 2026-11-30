@@ -1,5 +1,7 @@
 # 🛒 LEVEL 3: INTERMEDIATE - Lekcia 3 - Nákupovanie
 
+Kľúč k žiackym zadaniam: [lekcia 3.3](../KLUC_PRE_UCITELA.md#33-nákupy).
+
 ## 🎓 Pre Učitela
 
 ---

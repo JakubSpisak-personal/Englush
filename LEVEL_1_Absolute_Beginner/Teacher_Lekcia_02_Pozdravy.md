@@ -14,7 +14,7 @@
 | 19–26 min | Žiak rieši A–C; opravte pomocou kľúča. |
 | 26–31 min | Prečítajte dvakrát diktát D; žiak odpovie na otázky. |
 | 31–38 min | Žiak napíše a odohrá rozhovor E, potom si roly vymeňte. |
-| 38–43 min | Samostatne overte štyri kroky rozhovoru. |
+| 38–43 min | Samostatne overte päť krokov rozhovoru. |
 | 43–45 min | Zadajte domácu úlohu a zaznamenajte výsledok. |
 
 ## Kľúč k cvičeniam
@@ -35,8 +35,8 @@
 
 ## Overenie
 
-V rozhovore bez opory prideľte po jednom bode za: 1. vhodný pozdrav, 2. otázku na meno, 3. vlastné predstavenie, 4. rozlúčku. Skóre: ___/4. Pri posluchu D zapíšte skóre ___/3.
+V rozhovore bez opory sa žiaka opýtajte „How are you?“. Prideľte po jednom bode za: 1. vhodný pozdrav, 2. otázku na meno, 3. vlastné predstavenie, 4. zrozumiteľnú odpoveď na „How are you?“ (napríklad „I'm fine, thank you“), 5. rozlúčku. Skóre: ___/5. Pri posluchu D zapíšte skóre ___/3.
 
-Ak žiak dosiahne aspoň 3/4 pri rozhovore a 2/3 pri posluchu, pokračujte ďalej. Inak zopakujte konkrétne chýbajúce frázy a overte ich na ďalšom stretnutí. Pri výslovnosti uprednostnite zrozumiteľnosť pred napodobňovaním konkrétneho prízvuku.
+Ak žiak dosiahne aspoň 4/5 pri rozhovore vrátane odpovede na „How are you?“ a 2/3 pri posluchu, pokračujte ďalej. Inak zopakujte konkrétne chýbajúce frázy a overte ich na ďalšom stretnutí. Pri výslovnosti uprednostnite zrozumiteľnosť pred napodobňovaním konkrétneho prízvuku.
 
 **Čo zopakovať:** __________________________________________

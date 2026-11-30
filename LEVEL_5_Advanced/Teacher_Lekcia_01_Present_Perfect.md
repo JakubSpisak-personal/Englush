@@ -1,5 +1,7 @@
 # ✨ LEVEL 5: ADVANCED - Lekcia 1 - Present Perfect
 
+Kľúč k žiackym zadaniam: [lekcia 5.1](../KLUC_PRE_UCITELA.md#51-present-perfect).
+
 ## 🎓 Pre Učitela
 
 ---

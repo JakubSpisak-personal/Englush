@@ -1,5 +1,7 @@
 # 🎭 LEVEL 5: ADVANCED - Lekcia 2 - Podmínkové Vety (Conditionals)
 
+Kľúč k žiackym zadaniam: [lekcia 5.2](../KLUC_PRE_UCITELA.md#52-podmienkové-vety).
+
 ## 🎓 Pre Učitela
 
 ---

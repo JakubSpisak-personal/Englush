@@ -1,5 +1,7 @@
 # 🦁 LEVEL 3: INTERMEDIATE - Lekcia 4 - Zvieratá
 
+Kľúč k žiackym zadaniam: [lekcia 3.4](../KLUC_PRE_UCITELA.md#34-zvieratá).
+
 ## 🎓 Pre Učitela
 
 ---

@@ -67,7 +67,7 @@ Let's watch a movie!         - Poďme na film!
 
 **Cvičenie 2:** Dialóg
 ```
-A: "What's your favorite movie?"
+A: "What kind of movies do you like?"
 B: "I like action movies."
 ```
 

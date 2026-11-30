@@ -1,5 +1,7 @@
 # 🏥 LEVEL 4: UPPER INTERMEDIATE - Lekcia 4 - Zdravie a Choroba
 
+Kľúč k žiackym zadaniam: [lekcia 4.4](../KLUC_PRE_UCITELA.md#44-zdravie).
+
 ## 🎓 Pre Učitela
 
 ---

@@ -24,7 +24,7 @@
 | Arm | Rameno |
 | Finger | Prst |
 | Leg | Noha |
-| Foot | Päta |
+| Foot | Chodidlo |
 | Back | Chrbát |
 | Stomach | Brucho |
 | Heart | Srdce |

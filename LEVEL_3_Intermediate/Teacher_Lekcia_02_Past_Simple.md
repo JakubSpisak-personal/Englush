@@ -1,5 +1,7 @@
 # 📚 LEVEL 3: INTERMEDIATE - Lekcia 2 - Past Simple
 
+Kľúč k žiackym zadaniam: [lekcia 3.2](../KLUC_PRE_UCITELA.md#32-past-simple).
+
 ## 🎓 Pre Učitela
 
 ---

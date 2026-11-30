@@ -42,13 +42,13 @@ It costs...     - Stojí to...
 ## 🗣️ DIALÓG V OBCHODE
 
 ```
-Customer: "Good morning! Can I help you?"
-Shop: "Yes, I want to buy a shirt."
-Customer: "What color?"
-Shop: "Blue."
-Customer: "Here you are. It's $25."
-Shop: "Thank you! How much is it?"
-Customer: "It's twenty-five dollars."
+Shopkeeper: "Good morning! Can I help you?"
+Customer: "Yes, I want to buy a shirt."
+Shopkeeper: "What color?"
+Customer: "Blue."
+Shopkeeper: "Here you are."
+Customer: "Thank you! How much is it?"
+Shopkeeper: "It's twenty-five dollars."
 ```
 
 ---

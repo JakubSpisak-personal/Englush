@@ -16,7 +16,7 @@
 |------------|-----------|
 | Ráno | Morning |
 | Dopoludnie | Morning (9-12) |
-| Obed | Afternoon |
+| Obed | Lunch |
 | Popoludnie | Afternoon (12-6) |
 | Večer | Evening |
 | Noc | Night |

@@ -1,5 +1,7 @@
 # 🌟 LEVEL 4: UPPER INTERMEDIATE - Lekcia 8 - Budúcnosť a Sny
 
+Kľúč k žiackym zadaniam: [lekcia 4.8](../KLUC_PRE_UCITELA.md#48-sny).
+
 ## 🎓 Pre Učitela
 
 ---

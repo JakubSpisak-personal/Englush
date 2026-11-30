@@ -1,5 +1,7 @@
 # 🎵 LEVEL 4: UPPER INTERMEDIATE - Lekcia 7 - Kultúra a Zábava
 
+Kľúč k žiackym zadaniam: [lekcia 4.7](../KLUC_PRE_UCITELA.md#47-kultúra-a-zábava).
+
 ## 🎓 Pre Učitela
 
 ---

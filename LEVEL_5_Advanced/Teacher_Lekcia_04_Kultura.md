@@ -1,5 +1,7 @@
 # 🌍 LEVEL 5: ADVANCED - Lekcia 4 - Kultúra a Spoločnosť
 
+Kľúč k žiackym zadaniam: [lekcia 5.4](../KLUC_PRE_UCITELA.md#54-kultúra-a-spoločnosť).
+
 ## 🎓 Pre Učitela
 
 ---

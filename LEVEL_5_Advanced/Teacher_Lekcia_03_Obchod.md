@@ -1,5 +1,7 @@
 # 💼 LEVEL 5: ADVANCED - Lekcia 3 - Obchodná Angličtina
 
+Kľúč k žiackym zadaniam: [lekcia 5.3](../KLUC_PRE_UCITELA.md#53-obchodná-angličtina).
+
 ## 🎓 Pre Učitela
 
 ---

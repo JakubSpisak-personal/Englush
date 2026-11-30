@@ -34,8 +34,8 @@
 | Exercise | Cvičenie |
 | Gym | Telocvičňa |
 | Push-ups | Kliky |
-| Sit-ups | Podľahy |
-| Stretching | Precvičovanie |
+| Sit-ups | Sed-ľahy |
+| Stretching | Naťahovanie |
 | Yoga | Joga |
 | Healthy | Zdravý |
 | Energy | Energia |

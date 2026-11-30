@@ -1,5 +1,7 @@
 # 👨‍💼 LEVEL 4: UPPER INTERMEDIATE - Lekcia 5 - Práca a Povolania
 
+Kľúč k žiackym zadaniam: [lekcia 4.5](../KLUC_PRE_UCITELA.md#45-práca).
+
 ## 🎓 Pre Učitela
 
 ---

@@ -1,5 +1,7 @@
 # 🍔 LEVEL 2: BEGINNER - Lekcia 3 - Jedlo a Nápoje
 
+Kľúč k žiackym zadaniam: [lekcia 2.3](../KLUC_PRE_UCITELA.md#23-jedlo).
+
 ## 🎓 Pre Učitela
 
 ---

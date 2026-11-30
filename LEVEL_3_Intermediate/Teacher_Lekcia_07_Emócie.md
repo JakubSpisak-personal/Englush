@@ -1,5 +1,7 @@
 # ❤️ LEVEL 3: INTERMEDIATE - Lekcia 7 - Emócie a Pocity
 
+Kľúč k žiackym zadaniam: [lekcia 3.7](../KLUC_PRE_UCITELA.md#37-emócie).
+
 ## 🎓 Pre Učitela
 
 ---

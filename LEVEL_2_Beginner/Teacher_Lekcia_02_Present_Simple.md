@@ -1,5 +1,7 @@
 # 🏃 LEVEL 2: BEGINNER - Lekcia 2 - Present Simple (Činnosti)
 
+Kľúč k žiackym zadaniam: [lekcia 2.2](../KLUC_PRE_UCITELA.md#22-present-simple).
+
 ## 🎓 Pre Učitela - Pedagogický Materiál
 
 ---

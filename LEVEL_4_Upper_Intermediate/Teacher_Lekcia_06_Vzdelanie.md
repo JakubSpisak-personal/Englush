@@ -1,5 +1,7 @@
 # 🎓 LEVEL 4: UPPER INTERMEDIATE - Lekcia 6 - Vzdelanie
 
+Kľúč k žiackym zadaniam: [lekcia 4.6](../KLUC_PRE_UCITELA.md#46-vzdelanie).
+
 ## 🎓 Pre Učitela
 
 ---

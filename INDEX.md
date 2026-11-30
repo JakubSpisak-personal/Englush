@@ -13,7 +13,7 @@
 
 ## Ďalšie materiály – koncepty
 
-Nasledujúce materiály ešte potrebujú jazykovú a pedagogickú kontrolu vrátane doplnenia kľúčov. Číslovanie úrovní označuje poradie v tomto programe, nie overenú úroveň CEFR.
+Nasledujúce materiály ešte potrebujú jazykovú a pedagogickú kontrolu. [Kľúč k cvičeniam lekcií 2.1–5.7](KLUC_PRE_UCITELA.md) poskytuje riešenia a vzory; samotné lekcie zostávajú konceptmi. Číslovanie úrovní označuje poradie v tomto programe, nie overenú úroveň CEFR.
 
 - [Staršie verzie lekcií Level 1](LEVEL_1_Absolute_Beginner/) – použi radšej pracovné listy a plány vyššie
 - [Level 2: základy gramatiky, jedlo a rutina](LEVEL_2_Beginner/)
@@ -22,4 +22,4 @@ Nasledujúce materiály ešte potrebujú jazykovú a pedagogickú kontrolu vrát
 - [Level 5: ďalšie témy a koncept opakovania](LEVEL_5_Advanced/)
 - [Gramatika](Gramatika/) · [Slovník](Slovník/) · [Dialógy](Dialógy/) · [Doplnkové zdroje](BONUSOVÉ_MATERIÁLY.md)
 
-[Pôvodný 32-týždňový plán](01_UČEBNÝ_PLÁN.md) je orientačný a jeho číslovanie nie vždy zodpovedá súborom. Záverečný test a uznávaná certifikácia ešte nie sú pripravené.
+[Pôvodný 32-týždňový plán](01_UČEBNÝ_PLÁN.md) je orientačný a jeho číslovanie nie vždy zodpovedá súborom. [Interný záverečný test pre žiaka](LEVEL_5_Advanced/Student_Lekcia_08_Opakovanie.md) má [kľúč a posluch pre učiteľa](LEVEL_5_Advanced/Teacher_Lekcia_08_Opakovanie.md); nejde o uznávanú certifikáciu.

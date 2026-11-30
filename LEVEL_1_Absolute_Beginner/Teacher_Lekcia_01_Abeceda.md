@@ -30,7 +30,7 @@ Názvy písmen a ich zvuky v slovách odlišujte: C sa volá /siː/, ale v *cat*
 
 ## Záverečná skúška a postup
 
-1. Nadiktujte bez ukázania rovnakých päť písmen ako v D v inom poradí: **W, A, J, E, B**. Žiak ich zapíše. Kľúč: W, A, J, E, B. Skóre: ___/5.
+1. Nadiktujte bez ukázania nové písmená, každé dvakrát: **C, F, H, K, V**. Žiak ich zapíše. Kľúč: C, F, H, K, V. Skóre: ___/5.
 2. Ukážte napísané **A, E, I, G, J** v uvedenom poradí; žiak povie ich názvy bez tabuľky. Skóre: ___/5.
 3. Požiadajte ho, aby vyhláskoval **TOM**: T – O – M. Splnené: áno / nie.
 

@@ -26,8 +26,8 @@ Go    → Went     (Išiel som)
 See   → Saw      (Videl som)
 Eat   → Ate      (Jedol som)
 Drink → Drank    (Pil som)
-Was/Were (Bol som / Bol som)
-Did   → Did      (Robil som)
+Be    → Was/Were (Bol som / Boli sme)
+Do    → Did      (Robil som)
 ```
 
 **Vety:**

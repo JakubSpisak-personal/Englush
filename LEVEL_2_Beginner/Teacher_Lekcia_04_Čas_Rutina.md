@@ -1,5 +1,7 @@
 # ⏰ LEVEL 2: BEGINNER - Lekcia 4 - Časový Plán a Rutina
 
+Kľúč k žiackym zadaniam: [lekcia 2.4](../KLUC_PRE_UCITELA.md#24-denná-rutina).
+
 ## 🎓 Pre Učitela
 
 ---
@@ -21,7 +23,7 @@ Učiteľ: "Všetci máme rutinu. Zacneme behom, obedujeme, študujeme.
 ### Fáza 2: Teória - Časy (5 minút)
 ```
 Učiteľ: "Morning - Ráno (6-12)"
-        "Afternoon - Obed (12-6)"
+        "Afternoon - popoludnie; lunch - obed"
         "Evening - Večer (6-9)"
         "Night - Noc (9-6 ráno)"
 ```

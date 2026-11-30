@@ -1,5 +1,7 @@
 # ✈️ LEVEL 4: UPPER INTERMEDIATE - Lekcia 3 - Cestovanie
 
+Kľúč k žiackym zadaniam: [lekcia 4.3](../KLUC_PRE_UCITELA.md#43-cestovanie).
+
 ## 🎓 Pre Učitela
 
 ---

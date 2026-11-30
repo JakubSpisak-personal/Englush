@@ -228,13 +228,13 @@ Person A: "_____ you a student?"
 Person B: "_____, I _____ a student."
 
 Person A: "_____ is your teacher?"
-Person B: "My teacher _____ very nice!"
+Person B: "My teacher _____ Mr Brown."
 
 ODPOVEDE:
 Person B: "Yes, I am"
 Person A: "Are"
 Person B: "Yes, I am"
-Person A: "Who" alebo "Is" (závisí od vety)
+Person A: "Who"
 Person B: "is"
 ```
 

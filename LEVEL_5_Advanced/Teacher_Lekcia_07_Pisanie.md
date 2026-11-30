@@ -1,5 +1,7 @@
 # ✍️ LEVEL 5: ADVANCED - Lekcia 7 - Písanie Esejí
 
+Kľúč k žiackym zadaniam: [lekcia 5.7](../KLUC_PRE_UCITELA.md#57-písanie-eseje).
+
 ## 🎓 Pre Učitela
 
 ---

@@ -1,5 +1,7 @@
 # 🌲 LEVEL 3: INTERMEDIATE - Lekcia 5 - Príroda a Počasie
 
+Kľúč k žiackym zadaniam: [lekcia 3.5](../KLUC_PRE_UCITELA.md#35-príroda-a-počasie).
+
 ## 🎓 Pre Učitela
 
 ---

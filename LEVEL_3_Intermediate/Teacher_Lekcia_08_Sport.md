@@ -1,5 +1,7 @@
 # 🏃 LEVEL 3: INTERMEDIATE - Lekcia 8 - Šport a Cvičenie
 
+Kľúč k žiackym zadaniam: [lekcia 3.8](../KLUC_PRE_UCITELA.md#38-šport).
+
 ## 🎓 Pre Učitela
 
 ---

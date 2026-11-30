@@ -1,5 +1,7 @@
 # 🌍 LEVEL 4: UPPER INTERMEDIATE - Lekcia 1 - Budúcnosť (Future Simple)
 
+Kľúč k žiackym zadaniam: [lekcia 4.1](../KLUC_PRE_UCITELA.md#41-future-simple).
+
 ## 🎓 Pre Učitela
 
 ---

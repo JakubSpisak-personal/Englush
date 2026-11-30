@@ -25,7 +25,7 @@
 | Manager | Vedúci |
 | Secretary | Sekretárka |
 | Waiter | Čašník |
-| Farmer | Či |
+| Farmer | Farmár |
 
 ---
 

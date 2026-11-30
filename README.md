@@ -15,4 +15,4 @@ Prvé štyri hodiny trvajú 45–50 minút a obsahujú aj domácu úlohu, scená
 
 ## Stav ostatných materiálov
 
-[Index](INDEX.md) odkazuje aj na ďalšie koncepty. Ostatné lekcie, staršie súbory `Lekcia_*`, pôvodný [učebný plán](01_UČEBNÝ_PLÁN.md) a súhrny ešte neprešli rovnakou kontrolou: môžu obsahovať chyby, neúplné úlohy alebo chýbajúce riešenia. Plán je orientačný, nie záruka dosiahnutia určitej úrovne za 32 týždňov. Finálny test ani uznávaná certifikácia zatiaľ nie sú pripravené.
+[Index](INDEX.md) odkazuje aj na ďalšie koncepty. Ostatné lekcie, staršie súbory `Lekcia_*` a pôvodný [učebný plán](01_UČEBNÝ_PLÁN.md) ešte neprešli rovnakou kontrolou a môžu obsahovať chyby alebo neúplné úlohy. K existujúcim zadaniam lekcií 2.1–5.7 je pripravený [kľúč pre učiteľa](KLUC_PRE_UCITELA.md). Plán je orientačný, nie záruka dosiahnutia určitej úrovne za 32 týždňov. [Záverečný test](LEVEL_5_Advanced/Student_Lekcia_08_Opakovanie.md) slúži iba na interné overenie, nie na uznávanú certifikáciu.

@@ -8,12 +8,12 @@ Tento súbor používaj na sledovanie svojho pokroku. Každý týždeň si pozn�
 
 ## Stav materiálov a prvé hodiny
 
-Na vyučovanie sú pripravené lekcie 1.1 až 1.4. Lekcie úrovne 2 a vyššie sú zatiaľ koncepty, nie hotové testy ani certifikácia. Políčka nižšie označujú **tvoj vlastný pokrok**, nie stav prípravy materiálov.
+Na vyučovanie sú pripravené lekcie 1.1 až 1.4. Lekcie úrovne 2 a vyššie sú zatiaľ koncepty; existuje [interný záverečný test](LEVEL_5_Advanced/Student_Lekcia_08_Opakovanie.md), nie však uznávaná certifikácia. Políčka nižšie označujú **tvoj vlastný pokrok**, nie stav prípravy materiálov.
 
 | Lekcia | Dátum | Výsledok overenia | Čo zopakovať |
 |---|---|---|---|
 | 1.1 Abeceda | _____ | diktát ___/5, názvy ___/5, TOM áno/nie | _____ |
-| 1.2 Pozdravy | _____ | rozhovor ___/4, posluch ___/3 | _____ |
+| 1.2 Pozdravy | _____ | rozhovor ___/5, posluch ___/3 | _____ |
 | 1.3 Čísla | _____ | diktát ___/5, čítanie ___/5, počet áno/nie | _____ |
 | 1.4 Farby a rodina | _____ | farby ___/5, rodina ___/5, farba áno/nie, predstavenie áno/nie | _____ |
 
@@ -107,7 +107,7 @@ _________________________________
 
 ### Test na Konci Každého Levelu
 
-Testy pre celé úrovne ešte nie sú pripravené; tabuľka je iba rezerva pre budúce hodnotenie.
+Samostatné testy pre jednotlivé úrovne ešte nie sú pripravené; tabuľka je iba rezerva pre budúce hodnotenie. [Interný záverečný test](LEVEL_5_Advanced/Student_Lekcia_08_Opakovanie.md) pokrýva viacero tém kurzu.
 
 | Level | Dátum | Skóre | Pas/Neprešiel |
 |-------|-------|-------|--------------|

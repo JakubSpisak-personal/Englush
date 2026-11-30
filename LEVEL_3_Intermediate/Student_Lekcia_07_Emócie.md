@@ -20,7 +20,7 @@
 | Scared | Vystrašený |
 | Excited | Nadšený |
 | Tired | Unavený |
-| Bored | Nudný |
+| Bored | Znudený |
 | Sick | Chorý |
 | Nervous | Nervózny |
 | Calm | Pokojný |
@@ -34,7 +34,7 @@ I am happy.           - Som šťastný.
 I am sad.             - Som smutný.
 I feel great.         - Cítim sa skvelé.
 I feel terrible.      - Cítim sa hrozne.
-I'm worried.          - Jestem znepokoený.
+I'm worried.          - Som znepokojený.
 I'm excited.          - Som nadšený.
 
 Why are you sad?      - Prečo si smutný?

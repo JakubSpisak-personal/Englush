@@ -1,5 +1,7 @@
 # 📖 LEVEL 5: ADVANCED - Lekcia 5 - Čítanie a Interpretácia
 
+Kľúč k žiackym zadaniam: [lekcia 5.5](../KLUC_PRE_UCITELA.md#55-čítanie-a-interpretácia).
+
 ## 🎓 Pre Učitela
 
 ---

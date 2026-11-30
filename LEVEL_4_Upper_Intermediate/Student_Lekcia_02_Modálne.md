@@ -7,7 +7,7 @@
 - ✅ Could (mohol som, vedel som)
 - ✅ Should (mal by som)
 - ✅ Must (musím)
-- ✅ May (môj, možno)
+- ✅ May (môžem, možno)
 
 ---
 

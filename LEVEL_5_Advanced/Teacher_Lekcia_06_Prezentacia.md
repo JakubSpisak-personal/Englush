@@ -1,5 +1,7 @@
 # 🎤 LEVEL 5: ADVANCED - Lekcia 6 - Prezentácia a Hovorenie
 
+Kľúč k žiackym zadaniam: [lekcia 5.6](../KLUC_PRE_UCITELA.md#56-prezentácia).
+
 ## 🎓 Pre Učitela
 
 ---

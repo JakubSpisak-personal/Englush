@@ -15,7 +15,7 @@
 **Present Perfect = Skúsenosti z minulosti s vplyvom na teraz**
 
 ```
-Vzor: have/has + minulý čas (past participle)
+Vzor: have/has + minulé príčastie (past participle), napr. go → gone, eat → eaten
 
 I have studied.         (Študoval som)
 You have played.        (Hrali ste)
@@ -26,7 +26,7 @@ They have gone.         (Išli)
 Príklady:
 I have been to Paris.   (Bol som v Paríži)
 She has seen the movie. (Videla film)
-They have lived here.   (Žijú tu)
+They have lived here for three years. (Žijú tu už tri roky)
 ```
 
 **Záporne:**

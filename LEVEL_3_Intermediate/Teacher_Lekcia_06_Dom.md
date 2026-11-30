@@ -1,5 +1,7 @@
 # 🏠 LEVEL 3: INTERMEDIATE - Lekcia 6 - Dom a Miestnosti
 
+Kľúč k žiackym zadaniam: [lekcia 3.6](../KLUC_PRE_UCITELA.md#36-dom-a-miestnosti).
+
 ## 🎓 Pre Učitela
 
 ---

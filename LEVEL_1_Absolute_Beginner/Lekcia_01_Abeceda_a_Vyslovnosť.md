@@ -47,7 +47,7 @@ Anglická abeceda má 26 písmen. Začneme s názormi jednotlivých písmen a ic
 |------|--------------|---------|
 | **A** | Ako "a" v "mas" | **A**-pple |
 | **E** | Ako "e" v "medzi" | **E**-gg |
-| **I** | Ako "i" v "kriv" | **I**-ce |
+| **I** | Približne „aj“ | **I**-ce |
 | **O** | Ako "o" v "oblak" | **O**-range |
 | **U** | Ako "u" v "un" | **U**-mbrella |
 

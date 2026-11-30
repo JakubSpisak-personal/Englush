@@ -1,5 +1,7 @@
 # 2️⃣ LEVEL 2: BEGINNER - Lekcia 1 - Sloveso "To Be"
 
+Kľúč k žiackym zadaniam: [lekcia 2.1](../KLUC_PRE_UCITELA.md#21-to-be).
+
 ## 🎓 Pre Učitela - Pedagogický Materiál
 
 ---

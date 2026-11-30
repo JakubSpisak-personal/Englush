@@ -16,7 +16,8 @@ V tejto lekcii sa naučíš ako sa pozdraviť v angličtine. Sú to najprakticke
 | **Good morning** | **gud mórnin** | Dobré ráno |
 | **Good afternoon** | **gud áfternún** | Dobrý deň (popoludnie) |
 | **Good evening** | **gud ívnin** | Dobrý večer |
-| **Good night** | **gud nait** | Dobrú noc |
+
+**Good night** (gud nait) znamená „Dobrú noc“; používa sa pri lúčení, nie ako pozdrav pri stretnutí.
 
 ### Neformálne Pozdravy (Informal)
 
@@ -95,7 +96,7 @@ Keď ťa niekto pozdraví, tu sú časté odpovede:
 | **See you later** | **sí ju léjter** | Vidím ťa neskôr |
 | **See you tomorrow** | **sí ju tumóroul** | Vidím ťa zajtra |
 | **Have a nice day** | **hev e nais dej** | Pekný deň |
-| **Take care** | **tejk ker** | Majú sa |
+| **Take care** | **tejk ker** | Maj sa |
 
 ---
 
@@ -120,7 +121,7 @@ Doplň chýbajúce slová:
 
 **Person A:** "_______________! How are you?"  
 **Person B:** "Very well, thank you. _______________?"  
-**Person A:** "My name is _______________. _______________?"  
+**Person A:** "I'm fine, thank you. My name is _______________. _______________?"  
 **Person B:** "I'm Maria. Nice to meet you!"
 
 **Odpovede:**

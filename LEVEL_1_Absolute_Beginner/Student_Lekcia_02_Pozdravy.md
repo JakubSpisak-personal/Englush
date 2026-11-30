@@ -95,7 +95,7 @@ B: __________________________________________
 
 ## 5. Overenie
 
-Bez textu pozdrav učiteľa, spýtaj sa na jeho meno, povedz svoje meno a rozlúč sa. Ak sa učíš sám, vyskúšaj obe roly; výslovnosť si nechaj skontrolovať pri najbližšej príležitosti.
+Bez textu pozdrav učiteľa, spýtaj sa na jeho meno, povedz svoje meno, odpovedz na „How are you?“ a rozlúč sa. Ak sa učíš sám, vyskúšaj obe roly; výslovnosť si nechaj skontrolovať pri najbližšej príležitosti.
 
 - [ ] Viem pozdraviť a rozlúčiť sa.
 - [ ] Viem sa opýtať na meno a povedať svoje meno.

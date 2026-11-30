@@ -1,5 +1,7 @@
 # 🗣️ LEVEL 4: UPPER INTERMEDIATE - Lekcia 2 - Modálne Slovesá
 
+Kľúč k žiackym zadaniam: [lekcia 4.2](../KLUC_PRE_UCITELA.md#42-modálne-slovesá).
+
 ## 🎓 Pre Učitela
 
 ---

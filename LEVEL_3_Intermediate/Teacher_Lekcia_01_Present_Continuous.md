@@ -1,5 +1,7 @@
 # 🎬 LEVEL 3: INTERMEDIATE - Lekcia 1 - Present Continuous
 
+Kľúč k žiackym zadaniam: [lekcia 3.1](../KLUC_PRE_UCITELA.md#31-present-continuous).
+
 ## 🎓 Pre Učitela
 
 ---
